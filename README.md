@@ -1,6 +1,4 @@
 # CHARLS-CVD-InterpretAI
-Reproduction of interpretable AI model for CVD risk prediction based on CHARLS public cohort
-# CHARLS-CVD-InterpretAI
 基于CHARLS公共队列，复现心血管疾病（CVD）风险预测的可解释AI模型，采用SHAP完成模型解释。
 
 ## 环境依赖
